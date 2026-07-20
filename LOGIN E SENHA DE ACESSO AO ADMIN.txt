@@ -1,0 +1,11 @@
+COMO ACESSAR SEU PAINEL DE ADMINISTRAÇÃO!
+
+DIGITE
+www.seudominio.com.br/sistema
+
+DIGITE SEU USUÁRIO E SENHA
+
+USUÁRIO: admin
+SENHA: mudar123456
+
+Após acessar a are de administração de seu site . mude sua senha para mais segurança.
